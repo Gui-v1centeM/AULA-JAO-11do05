@@ -1,3 +1,8 @@
-// run `node index.js` in the terminal
+function CaulcularPedido (preco, quantidade){
+   let = preco * quantidade;
+   return total;
+};
 
-console.log(`Hello Node.js v${process.versions.node}!`);
+let Resultado = CaulcularPedido(12,3);
+
+console.log("Valor total do pedido é; ", Resultado);
